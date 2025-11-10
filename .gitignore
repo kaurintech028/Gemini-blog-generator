@@ -1,0 +1,6 @@
+# Ignore sensitive & unnecessary files
+.env
+__pycache__/
+*.pyc
+generated_blogs/
+assets/*.psd
